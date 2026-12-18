@@ -1,0 +1,17 @@
+name: financial-sales-insider
+type: remote
+meta:
+  category: finance
+  tags:
+    - finance
+    - tax
+    - irs
+    - research
+    - remote
+about:
+  title: Financial Sales Insider Tax Help
+  description: Search US tax guides, read sourced IRS research data and run 2026-2027 IRS penalty, capital gains and estimated tax calculators.
+  icon: https://www.financialsalesinsider.com/apple-touch-icon.png
+remote:
+  transport_type: streamable-http
+  url: https://www.financialsalesinsider.com/mcp
